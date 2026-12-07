@@ -25,15 +25,15 @@
 ### 📊 GitHub stats
 
 <div align="center">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=mtayyab-saleem&show_icons=true&hide_border=true&theme=github_dark&title_color=00b8c4&icon_color=00b8c4&include_all_commits=true&count_private=true&hide_title=true&rank_icon=github"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mtayyab-saleem&layout=compact&hide_border=true&theme=github_dark&title_color=00b8c4&langs_count=6"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mtayyab-saleem&theme=github_dark"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mtayyab-saleem&theme=github_dark"/>
 <img src="https://streak-stats.demolab.com?user=mtayyab-saleem&hide_border=true&theme=github-dark-blue&background=0d1117&ring=00b8c4&fire=00b8c4&currStreakLabel=00b8c4" width="100%"/>
 </div>
 
 ### 🟩 Contributions
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mtayyab-saleem&bg_color=0d1117&color=c9d1d9&line=00b8c4&point=ffffff&area=true&area_color=00b8c4&hide_border=true&custom_title=Last%2031%20days" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mtayyab-saleem&theme=github_dark" width="100%"/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mtayyab-saleem/mtayyab-saleem/output/github-snake-dark.svg"/>
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/mtayyab-saleem/mtayyab-saleem/output/github-snake.svg" width="100%"/>
